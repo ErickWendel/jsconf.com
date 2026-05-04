@@ -19,7 +19,19 @@
 #     site: https://20xx.jsconf.tba
 #     logo: /images/jsconf_tba.png
 #     status: opencfp # and add onsale to the same line for both
-#
+# JSConf BR
+- jsconfbr:
+    name: JSConf BR
+    description: JSConf Brasil
+    site: http://www.jsconf.com.br
+    logo: images/jsconf_br.png
+    location: São Paulo, Brazil
+    status:
+      - opencfp:
+          end: 08/28/2026
+      - onsale:
+          end: 11/28/2026
+
 # JSConf North America
 - jsconfus:
     name: JSConf North America
@@ -101,12 +113,6 @@
     name: JSConf AR
     site: http://www.jsconfar.com
     logo: images/jsconf_ar.png
-
-# JSConf BR
-- jsconfbr:
-    name: JSConf BR
-    site: http://www.jsconfbr.org
-    logo: images/jsconf_br.png
 
 # JSConf CO
 - jsconfco:
